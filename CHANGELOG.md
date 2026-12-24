@@ -6,6 +6,8 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+## [0.4.0] - 2026-12-25
+
 ### Removed
 
 - **Breaking:** `InboxListParams`, `InboxThreadListParams` and `InboxConversationListParams` drop
@@ -75,11 +77,6 @@ All notable changes to this project are documented here. The format follows
 - `inbox.resolve(ResolveInboxParams)` resolves every unanswered item of one type in bulk,
   optionally only on some accounts or only items dated `before` an instant, and returns how many
   changed. Nothing reaches a platform. Needs `inbox`.
-
-## [0.4.0] - 2026-10-18
-
-### Added
-
 - `queue`: the posting queue. `queue.slots(workspaceId)`, `createSlot`, `updateSlot`, `deleteSlot`,
   `next` and `preview` as `QueueSlot`, `QueueSlotDeleted` and `QueueNext`, with
   `CreateQueueSlotParams` and `UpdateQueueSlotParams`. `CreatePostParams` and `UpdatePostParams`
