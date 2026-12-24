@@ -9,6 +9,7 @@ package com.fopost.model
 public object Platforms {
     public const val TWITTER: String = "twitter"
     public const val LINKEDIN: String = "linkedin"
+    public const val LINKEDIN_PAGE: String = "linkedin-page"
     public const val FACEBOOK: String = "facebook"
     public const val INSTAGRAM: String = "instagram"
     public const val INSTAGRAM_BUSINESS: String = "instagram-business"
@@ -43,7 +44,8 @@ public object Platforms {
     public const val WHATSAPP: String = "whatsapp"
 
     public val ALL: List<String> = listOf(
-        TWITTER, LINKEDIN, FACEBOOK, INSTAGRAM, INSTAGRAM_BUSINESS, TELEGRAM, TWITCH, DISCORD,
+        TWITTER, LINKEDIN, LINKEDIN_PAGE, FACEBOOK, INSTAGRAM, INSTAGRAM_BUSINESS, TELEGRAM, TWITCH,
+        DISCORD,
         SLACK, REDDIT, PINTEREST, SNAPCHAT, TUMBLR, DRIBBBLE, MEWE, TIKTOK, YOUTUBE, BLUESKY, THREADS,
         MASTODON, LEMMY, DEVTO, HASHNODE, MEDIUM, SUBSTACK, GOOGLE_BUSINESS, KICK, LISTMONK,
         WORDPRESS, NOSTR, WHOP, SKOOL, WHATSAPP,
