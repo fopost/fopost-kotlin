@@ -36,6 +36,7 @@ All notable changes to this project are documented here. The format follows
 
 ### Added
 
+- `Platforms.LINKEDIN_PAGE`.
 - `designs`: `list`, `create`, `get`, `update`, `delete`, `versions`, `restoreVersion`,
   `duplicate`, `export`, `bulk`, `posts`, `textToSlides` and `fromPost`, with `Design`,
   `DesignSaved`, `DesignVersion`, `DesignExport`, `DesignPost` and `TextSlides`. The design

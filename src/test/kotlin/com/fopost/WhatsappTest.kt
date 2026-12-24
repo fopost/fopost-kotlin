@@ -28,6 +28,12 @@ class WhatsappTest {
     }
 
     @Test
+    fun `linkedin page is on the platform list`() {
+        assertEquals("linkedin-page", Platforms.LINKEDIN_PAGE)
+        assertTrue(Platforms.ALL.contains(Platforms.LINKEDIN_PAGE))
+    }
+
+    @Test
     fun `whatsapp is on the platform list`() {
         assertEquals("whatsapp", Platforms.WHATSAPP)
         assertTrue(Platforms.ALL.contains(Platforms.WHATSAPP))
